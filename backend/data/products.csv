@@ -1,0 +1,7 @@
+sku,name,category,price,in_stock
+BK-001,pragmatic programmer,Books,42.50,true
+BK-002,clean code,Books,33.95,true
+BK-003,design patterns,Books,54.99,false
+EL-100,wireless mouse,Electronics,19.99,yes
+EL-200,mechanical keyboard,Electronics,89.00,true
+HM-010,ceramic mug,Home,8.50,0
